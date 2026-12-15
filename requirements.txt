@@ -1,0 +1,8 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.8
+pytest>=8.0
+jupyter>=1.0
+nbformat>=5.9
+nbclient>=0.9
